@@ -18,6 +18,8 @@ It visualizes the current dispatch state as a pixel-style 3D headquarters: each 
 
 ## Screenshot / UI Concept
 
+![Hermes Agent Office dashboard](assets/screenshots/hermes-agent-office-dashboard.png)
+
 The app renders a pixel-art headquarters with:
 
 - Executive/Core room
