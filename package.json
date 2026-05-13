@@ -1,0 +1,13 @@
+{
+  "name": "hermes-agent-office",
+  "version": "0.1.0",
+  "description": "Standalone 3D read-only monitor for Hermes/OpenClaw agent dispatch state.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.164.1"
+  }
+}
